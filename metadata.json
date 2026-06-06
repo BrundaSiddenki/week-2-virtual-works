@@ -1,0 +1,6 @@
+{
+  "name": "User Profile Card Generator",
+  "description": "Generate, customize, and enhance digital user profile cards with custom themes, avatars, and AI-powered taglines and bio transformations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
